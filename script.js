@@ -2,25 +2,43 @@
    LEGO Portfolio — Interactive JS
    ============================== */
 
+// Respect users who prefer reduced motion
+const prefersReducedMotion =
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 // ---- SMOOTH SCROLLING ----
 document.querySelectorAll('.nav-brick').forEach(link => {
     link.addEventListener('click', function (e) {
         e.preventDefault();
         const target = document.querySelector(this.getAttribute('href'));
-        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (target) {
+            target.scrollIntoView({
+                behavior: prefersReducedMotion ? 'auto' : 'smooth',
+                block: 'start'
+            });
+        }
     });
 });
 
-// ---- ACTIVE NAV ON SCROLL ----
-window.addEventListener('scroll', () => {
-    let current = '';
-    document.querySelectorAll('.section').forEach(sec => {
-        if (window.scrollY >= sec.offsetTop - 260) current = sec.id;
+// ---- ACTIVE NAV ON SCROLL (IntersectionObserver) ----
+const navLinks = document.querySelectorAll('.nav-brick');
+
+function setActiveNav(id) {
+    navLinks.forEach(link => {
+        const isActive = link.getAttribute('href') === `#${id}`;
+        link.classList.toggle('active', isActive);
+        if (isActive) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
     });
-    document.querySelectorAll('.nav-brick').forEach(link => {
-        link.classList.toggle('active', link.getAttribute('href') === `#${current}`);
+}
+
+const navObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) setActiveNav(entry.target.id);
     });
-}, { passive: true });
+}, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+
+document.querySelectorAll('.section').forEach(sec => navObserver.observe(sec));
 
 // ---- BRICK CLICK COUNTER ----
 let brickCount = 0;
@@ -72,6 +90,7 @@ function playBrickSound() {
 const PARTICLE_COLORS = ['#DA291C', '#006DB7', '#00A550', '#F5CD2F', '#FF6600'];
 
 function spawnStudParticles(x, y) {
+    if (prefersReducedMotion) return;
     const color = PARTICLE_COLORS[Math.floor(Math.random() * PARTICLE_COLORS.length)];
     for (let i = 0; i < 9; i++) {
         const stud  = document.createElement('div');
@@ -108,8 +127,12 @@ document.addEventListener('click', function (e) {
 // ---- COLOR SELECTOR ----
 document.querySelectorAll('.color-brick').forEach(brick => {
     brick.addEventListener('click', function () {
-        document.querySelectorAll('.color-brick').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.color-brick').forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-pressed', 'false');
+        });
         this.classList.add('active');
+        this.setAttribute('aria-pressed', 'true');
 
         const color = this.style.background;
         const dark  = this.dataset.dark || 'rgba(0,0,0,0.4)';
@@ -132,6 +155,10 @@ const buildObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.08, rootMargin: '0px 0px -60px 0px' });
 
 document.querySelectorAll('.lego-card, .section-title-brick').forEach((el, i) => {
+    if (prefersReducedMotion) {
+        el.classList.add('visible'); // show immediately, no entrance animation
+        return;
+    }
     el.classList.add('build-in');
     el.style.transitionDelay = `${(i % 4) * 0.08}s`;
     buildObserver.observe(el);
@@ -140,25 +167,27 @@ document.querySelectorAll('.lego-card, .section-title-brick').forEach((el, i) =>
 // ---- CURSOR STUD TRAIL ----
 let lastTrail = 0;
 
-document.addEventListener('mousemove', (e) => {
-    const now = performance.now();
-    if (now - lastTrail < 55) return;
-    lastTrail = now;
+if (!prefersReducedMotion) {
+    document.addEventListener('mousemove', (e) => {
+        const now = performance.now();
+        if (now - lastTrail < 55) return;
+        lastTrail = now;
 
-    const stud = document.createElement('div');
-    stud.className = 'cursor-trail-stud';
-    stud.style.left = `${e.clientX - 5}px`;
-    stud.style.top  = `${e.clientY - 5}px`;
-    document.body.appendChild(stud);
+        const stud = document.createElement('div');
+        stud.className = 'cursor-trail-stud';
+        stud.style.left = `${e.clientX - 5}px`;
+        stud.style.top  = `${e.clientY - 5}px`;
+        document.body.appendChild(stud);
 
-    // Fade out after brief pause
-    setTimeout(() => {
-        stud.style.opacity   = '0';
-        stud.style.transform = 'scale(0)';
-    }, 60);
+        // Fade out after brief pause
+        setTimeout(() => {
+            stud.style.opacity   = '0';
+            stud.style.transform = 'scale(0)';
+        }, 60);
 
-    setTimeout(() => stud.remove(), 380);
-}, { passive: true });
+        setTimeout(() => stud.remove(), 380);
+    }, { passive: true });
+}
 
 // ---- CONSOLE EASTER EGG ----
 console.log(

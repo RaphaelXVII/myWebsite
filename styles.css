@@ -244,6 +244,58 @@ body {
     animation: none;
 }
 
+/* ---- HERO TAGLINE / CTA ---- */
+.tagline {
+    display: inline-block;
+    margin-top: 14px;
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    background: rgba(255, 255, 255, 0.45);
+    padding: 7px 16px;
+    border-radius: 5px;
+    letter-spacing: 0.3px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 2px 0 rgba(0, 0, 0, 0.12);
+}
+
+/* ---- SKIP LINK (keyboard / screen-reader users) ---- */
+.skip-link {
+    position: fixed;
+    top: -60px;
+    left: 18px;
+    z-index: 2000;
+    background: var(--lego-yellow);
+    color: var(--text-dark);
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    box-shadow: 0 4px 0 var(--lego-yellow-dark), 0 6px 12px rgba(0, 0, 0, 0.35);
+    transition: top 0.2s ease;
+}
+
+.skip-link:focus { top: 14px; }
+
+/* ---- VISIBLE FOCUS RINGS (keyboard navigation) ---- */
+.nav-brick:focus-visible,
+.social-btn:focus-visible,
+.btn-link:focus-visible,
+.color-brick:focus-visible,
+.skip-link:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+/* color-brick is now a <button> — strip default button styling */
+.color-brick {
+    border: none;
+    padding: 0;
+    font: inherit;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
 /* ---- BRICK COUNTER ---- */
 .brick-counter {
     position: fixed;
@@ -719,4 +771,22 @@ body {
     .social-btn { padding: 10px 20px; font-size: 0.92rem; }
     .brick-counter { font-size: 0.85rem; padding: 6px 12px; top: 12px; right: 12px; }
     .floating-brick { font-size: 0.8rem; padding: 7px 13px; }
+}
+
+/* ---- REDUCED MOTION ----
+   Respect users who prefer less animation (vestibular / motion sensitivity).
+   Keeps the look; removes the movement. */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .floating-bricks { display: none; }        /* stop constant floating */
+    .build-in { opacity: 1; transform: none; } /* show content immediately */
+    .header-plate { animation: none; }
 }

@@ -3,7 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Raphael Talon | CS Major</title>
+    <title>Raphael Talon | Computer Science Major &amp; Developer</title>
+
+    <!-- SEO -->
+    <meta name="description" content="Raphael Talon — Computer Science major, developer, and builder. Explore my projects in AI, web, and app development, and get in touch.">
+    <meta name="author" content="Raphael Talon">
+    <meta name="theme-color" content="#F5CD2F">
+    <!-- Update this to your real domain once deployed (e.g. GitHub Pages / custom domain) -->
+    <!-- <link rel="canonical" href="https://your-domain.com/"> -->
+
+    <!-- Open Graph / Social sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Raphael Talon | Computer Science Major &amp; Developer">
+    <meta property="og:description" content="CS major passionate about building innovative tech. Projects in AI, web, and app development.">
+    <meta property="og:image" content="IMG_1363.PNG">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter / X card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Raphael Talon | Computer Science Major &amp; Developer">
+    <meta name="twitter:description" content="CS major passionate about building innovative tech. Projects in AI, web, and app development.">
+    <meta name="twitter:image" content="IMG_1363.PNG">
+
+    <!-- Favicon (inline LEGO brick emoji so there's no extra file) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧱</text></svg>">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;900&display=swap" rel="stylesheet">
@@ -11,8 +35,11 @@
 </head>
 <body>
 
+    <!-- Skip to content (keyboard / screen-reader users) -->
+    <a href="#about" class="skip-link">Skip to content</a>
+
     <!-- LEGO Baseplate Background -->
-    <div class="baseplate"></div>
+    <div class="baseplate" aria-hidden="true"></div>
 
     <!-- Floating LEGO Bricks -->
     <div class="floating-bricks" aria-hidden="true">
@@ -29,20 +56,20 @@
     </div>
 
     <!-- Brick Counter -->
-    <div class="brick-counter" id="brickCounter">🧱 <span id="brickCount">0</span></div>
+    <div class="brick-counter" id="brickCounter" role="status" aria-live="polite" aria-label="LEGO bricks clicked">🧱 <span id="brickCount">0</span></div>
 
     <!-- Color Selector -->
-    <div class="color-selector" id="colorSelector">
-        <div class="color-brick active" data-dark="#8B0000" style="background:#DA291C" title="Red"></div>
-        <div class="color-brick" data-dark="#003B6A" style="background:#006DB7" title="Blue"></div>
-        <div class="color-brick" data-dark="#005828" style="background:#00A550" title="Green"></div>
-        <div class="color-brick" data-dark="#B89000" style="background:#F5CD2F" title="Yellow"></div>
+    <div class="color-selector" id="colorSelector" role="group" aria-label="Accent color theme">
+        <button type="button" class="color-brick active" data-dark="#8B0000" style="background:#DA291C" aria-label="Red theme" aria-pressed="true"></button>
+        <button type="button" class="color-brick" data-dark="#003B6A" style="background:#006DB7" aria-label="Blue theme" aria-pressed="false"></button>
+        <button type="button" class="color-brick" data-dark="#005828" style="background:#00A550" aria-label="Green theme" aria-pressed="false"></button>
+        <button type="button" class="color-brick" data-dark="#B89000" style="background:#F5CD2F" aria-label="Yellow theme" aria-pressed="false"></button>
     </div>
 
     <!-- Header -->
     <header class="main-header">
         <div class="header-plate">
-            <div class="studs-row"></div>
+            <div class="studs-row" aria-hidden="true"></div>
             <div class="header-content">
                 <div class="header-photo-wrap">
                     <img src="IMG_1363.PNG" alt="Raphael Talon" class="header-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
@@ -51,6 +78,7 @@
                 <div class="header-text">
                     <h1 class="main-title">RAPHAEL TALON</h1>
                     <p class="subtitle">Computer Science Major · Developer · Builder</p>
+                    <p class="tagline">Open to SWE internships — let's build something 🧱</p>
                 </div>
                 <div class="header-photo-wrap">
                     <img src="IMG_1364.PNG" alt="Raphael Talon" class="header-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
@@ -61,7 +89,7 @@
     </header>
 
     <!-- Navigation -->
-    <nav class="nav-bar">
+    <nav class="nav-bar" aria-label="Primary">
         <a href="#about"    class="nav-brick brick-red">About</a>
         <a href="#skills"   class="nav-brick brick-blue">Skills</a>
         <a href="#projects" class="nav-brick brick-green">Projects</a>
@@ -69,16 +97,16 @@
     </nav>
 
     <!-- Main Content -->
-    <main class="container">
+    <main class="container" id="main">
 
         <!-- About -->
-        <section id="about" class="section">
+        <section id="about" class="section" aria-labelledby="about-title">
             <div class="section-title-brick brick-blue">
-                <div class="studs-row"></div>
-                <h2 class="section-title">About Me</h2>
+                <div class="studs-row" aria-hidden="true"></div>
+                <h2 class="section-title" id="about-title">About Me</h2>
             </div>
             <div class="lego-card card-white">
-                <div class="studs-row studs-dark"></div>
+                <div class="studs-row studs-dark" aria-hidden="true"></div>
                 <div class="card-content text-dark">
                     <p>Hii! My name is Raphael Talon, a Computer Science major (B.A) passionate about building innovative tech apps and changing lives with new ideas. I love analyzing problems and turning them into code, exploring new technologies, and creating projects that help me learn new coding skills.</p>
                     <p>When I'm not coding, you can catch me playing soccer ⚽️, in the gym 🏋🏾, exploring the city 🌇, or listening to frank ocean 🌊.</p>
@@ -87,14 +115,14 @@
         </section>
 
         <!-- Skills -->
-        <section id="skills" class="section">
+        <section id="skills" class="section" aria-labelledby="skills-title">
             <div class="section-title-brick brick-red">
-                <div class="studs-row"></div>
-                <h2 class="section-title">Skills &amp; Stack</h2>
+                <div class="studs-row" aria-hidden="true"></div>
+                <h2 class="section-title" id="skills-title">Skills &amp; Stack</h2>
             </div>
             <div class="skills-grid">
                 <div class="lego-card card-red skill-card">
-                    <div class="studs-row"></div>
+                    <div class="studs-row" aria-hidden="true"></div>
                     <div class="card-content">
                         <span class="skill-icon">💻</span>
                         <h3>Languages</h3>
@@ -102,7 +130,7 @@
                     </div>
                 </div>
                 <div class="lego-card card-blue skill-card">
-                    <div class="studs-row"></div>
+                    <div class="studs-row" aria-hidden="true"></div>
                     <div class="card-content">
                         <span class="skill-icon">🚀</span>
                         <h3>Frameworks</h3>
@@ -110,7 +138,7 @@
                     </div>
                 </div>
                 <div class="lego-card card-yellow skill-card">
-                    <div class="studs-row studs-dark"></div>
+                    <div class="studs-row studs-dark" aria-hidden="true"></div>
                     <div class="card-content text-dark">
                         <span class="skill-icon">🛠️</span>
                         <h3>Tools</h3>
@@ -118,7 +146,7 @@
                     </div>
                 </div>
                 <div class="lego-card card-green skill-card">
-                    <div class="studs-row"></div>
+                    <div class="studs-row" aria-hidden="true"></div>
                     <div class="card-content">
                         <span class="skill-icon">👨🏾‍💻</span>
                         <h3>Interests</h3>
@@ -129,14 +157,14 @@
         </section>
 
         <!-- Projects -->
-        <section id="projects" class="section">
+        <section id="projects" class="section" aria-labelledby="projects-title">
             <div class="section-title-brick brick-green">
-                <div class="studs-row"></div>
-                <h2 class="section-title">Featured Projects</h2>
+                <div class="studs-row" aria-hidden="true"></div>
+                <h2 class="section-title" id="projects-title">Featured Projects</h2>
             </div>
             <div class="projects-grid">
                 <div class="lego-card card-blue project-card">
-                    <div class="studs-row"></div>
+                    <div class="studs-row" aria-hidden="true"></div>
                     <div class="card-content">
                         <div class="project-header">
                             <h3>Agent Powered Patient Monitor ⚕️</h3>
@@ -144,13 +172,13 @@
                         </div>
                         <p>A real-time, AI-powered patient monitoring platform that combines automated alerts, live vitals tracking, and an intelligent chat agent to help healthcare workers manage patients more efficiently.</p>
                         <div class="project-links">
-                            <a href="https://github.com/RaphaelXVII/Agent-Powered-Patient-Moniter" class="btn-link">View Code →</a>
-                            <a href="https://youtu.be/CyOTB0yKSfQ" class="btn-link">Live Demo →</a>
+                            <a href="https://github.com/RaphaelXVII/Agent-Powered-Patient-Moniter" target="_blank" rel="noopener" class="btn-link">View Code →</a>
+                            <a href="https://youtu.be/CyOTB0yKSfQ" target="_blank" rel="noopener" class="btn-link">Live Demo →</a>
                         </div>
                     </div>
                 </div>
                 <div class="lego-card card-green project-card">
-                    <div class="studs-row"></div>
+                    <div class="studs-row" aria-hidden="true"></div>
                     <div class="card-content">
                         <div class="project-header">
                             <h3>GradTrack 🎓</h3>
@@ -158,13 +186,13 @@
                         </div>
                         <p>Immersive AI-powered degree planning application that aligns academic decisions with career outcomes, cost efficiency, and instructor quality — instantly.</p>
                         <div class="project-links">
-                            <a href="https://github.com/RaphaelXVII/GradTrack" class="btn-link">View Code →</a>
-                            <a href="https://howdoigraduate.wiki" class="btn-link">Live Demo →</a>
+                            <a href="https://github.com/RaphaelXVII/GradTrack" target="_blank" rel="noopener" class="btn-link">View Code →</a>
+                            <a href="https://howdoigraduate.wiki" target="_blank" rel="noopener" class="btn-link">Live Demo →</a>
                         </div>
                     </div>
                 </div>
                 <div class="lego-card card-red project-card">
-                    <div class="studs-row"></div>
+                    <div class="studs-row" aria-hidden="true"></div>
                     <div class="card-content">
                         <div class="project-header">
                             <h3>PokeFinder</h3>
@@ -172,7 +200,7 @@
                         </div>
                         <p>A simple React Native app that lets users search for any Pokémon and instantly view its basic stats, details, and information.</p>
                         <div class="project-links">
-                            <a href="https://github.com/RaphaelXVII/PokemonInfo" class="btn-link">View Code →</a>
+                            <a href="https://github.com/RaphaelXVII/PokemonInfo" target="_blank" rel="noopener" class="btn-link">View Code →</a>
                             <a href="#" class="btn-link">Demo coming soon →</a>
                         </div>
                     </div>
@@ -181,20 +209,20 @@
         </section>
 
         <!-- Contact -->
-        <section id="contact" class="section">
+        <section id="contact" class="section" aria-labelledby="contact-title">
             <div class="section-title-brick brick-orange">
-                <div class="studs-row"></div>
-                <h2 class="section-title">Get In Touch</h2>
+                <div class="studs-row" aria-hidden="true"></div>
+                <h2 class="section-title" id="contact-title">Get In Touch</h2>
             </div>
             <div class="contact-box">
-                <div class="studs-row studs-dark"></div>
+                <div class="studs-row studs-dark" aria-hidden="true"></div>
                 <div class="contact-box-content">
                     <p class="contact-text">Feel free to reach out or connect with me on my socials!</p>
                     <div class="social-links">
-                        <a href="https://github.com/RaphaelXVII"                 class="social-btn s-blue">GitHub</a>
-                        <a href="https://www.linkedin.com/in/raphaeltalonfiu"     class="social-btn s-blue">LinkedIn</a>
-                        <a href="Raphael_Talons_Resume-3.pdf"                     class="social-btn s-green">Resume</a>
-                        <a href="https://www.instagram.com/raphael.xvii/"         class="social-btn s-red">Instagram</a>
+                        <a href="https://github.com/RaphaelXVII" target="_blank" rel="noopener" class="social-btn s-blue">GitHub</a>
+                        <a href="https://www.linkedin.com/in/raphaeltalonfiu" target="_blank" rel="noopener" class="social-btn s-blue">LinkedIn</a>
+                        <a href="Raphael_Talons_Resume-3.pdf" target="_blank" rel="noopener" class="social-btn s-green">Resume</a>
+                        <a href="https://www.instagram.com/raphael.xvii/" target="_blank" rel="noopener" class="social-btn s-red">Instagram</a>
                     </div>
                 </div>
             </div>
@@ -205,7 +233,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-plate">
-            <div class="studs-row studs-dark"></div>
+            <div class="studs-row studs-dark" aria-hidden="true"></div>
             <div class="footer-content">
                 <p>🧱 Built by Raphael Talon</p>
             </div>
