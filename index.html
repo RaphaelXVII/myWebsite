@@ -135,7 +135,7 @@
                     <div class="card-content">
                         <span class="skill-icon">🚀</span>
                         <h3>Frameworks &amp; Libraries</h3>
-                        <p>Flask, React, Streamlit, JUnit 5</p>
+                        <p>Flask, FastAPI, React, Streamlit, Three.js, JUnit 5</p>
                     </div>
                 </div>
                 <div class="lego-card card-yellow skill-card">
@@ -159,7 +159,7 @@
                     <div class="card-content">
                         <span class="skill-icon">🧱</span>
                         <h3>Concepts</h3>
-                        <p>REST APIs, OAuth 2.0, unit testing, data validation, XML/SOAP</p>
+                        <p>REST APIs, OAuth 2.0, AI agents (Gemini, Google ADK), unit testing, data validation, XML/SOAP</p>
                     </div>
                 </div>
             </div>
@@ -185,10 +185,9 @@
                             <span class="exp-date">Feb 2026 – Present</span>
                         </div>
                         <ul class="exp-points">
-                            <li>Logged 1,300+ hours of structured data collection for FSD (Supervised) as a full-time operator (40 hrs/week), capturing multimodal sensor data across diverse real-world conditions.</li>
-                            <li>Supported Tesla's driverless Robotaxi service in Miami (Model Y Robotaxi and Cybercab), contributing to data operations and system monitoring on public roads.</li>
-                            <li>Monitored and debugged data acquisition hardware and software in real time to ensure dataset integrity and continuity.</li>
-                            <li>Analyzed data quality and documented edge-case scenarios, producing detailed reports that support model validation and continuous improvement of autonomy systems.</li>
+                            <li>Logged 1,300+ hours of FSD (Supervised) data collection as a full-time operator, capturing multimodal sensor data in diverse real-world conditions.</li>
+                            <li>Supported Tesla's driverless Robotaxi service in Miami (Model Y Robotaxi and Cybercab) through data operations and real-time system monitoring.</li>
+                            <li>Debugged data acquisition hardware and software and documented edge cases in reports supporting autonomy model validation.</li>
                         </ul>
                     </div>
                 </div>
@@ -205,10 +204,9 @@
                             <span class="exp-date">Jan 2026 – May 2026</span>
                         </div>
                         <ul class="exp-points">
-                            <li>Built and deployed an AI-powered government-form finder (Python, Streamlit, Gemini API, Google Cloud) that cut lookup across 60+ federal documents from 20–30 minutes to 3–5 seconds per query for users in six states.</li>
-                            <li>Implemented hybrid authentication (service account plus OAuth 2.0 with PKCE) so each user uploads PDFs to a shared Google Drive folder under their own account, with test-user access control.</li>
-                            <li>Hardened the app with Streamlit Secrets, team-only access, caching and a 60-second refresh cooldown, and duplicate-aware Drive sync, and deployed it on Streamlit Cloud for zero-install team access.</li>
-                            <li>Evaluated AWS Optical Character Recognition (OCR) so users could scan documents and extract data into the platform.</li>
+                            <li>Built and deployed an AI government-form finder (Python, Streamlit, Gemini API, Google Cloud) that cut lookup across 60+ federal documents from 20–30 minutes to 3–5 seconds for users in six states.</li>
+                            <li>Implemented hybrid authentication (service account plus OAuth 2.0 with PKCE) so users upload PDFs to a shared Google Drive under their own accounts.</li>
+                            <li>Added production safeguards (secrets management, team-only access, caching, duplicate-aware Drive sync) and evaluated AWS OCR for document scanning.</li>
                         </ul>
                     </div>
                 </div>
@@ -225,9 +223,8 @@
                             <span class="exp-date">Feb 2026 – Apr 2026</span>
                         </div>
                         <ul class="exp-points">
-                            <li>Contributed to BoxLang, an open-source dynamic JVM language, on a 3-person team that added SOAP header support to its SOAP client. The feature was merged upstream and shipped in BoxLang v1.13.0.</li>
-                            <li>Wrote the JUnit 5 test suite for the new withSoapHeaders() API: 9 of the 11 tests in the shipped suite, covering accepted value types and rejection of null headers, invalid XML element names, and non-scalar values.</li>
-                            <li>Implemented XML validation for header names and values and an early SOAP 1.1/1.2 header-injection approach, revised through review with the maintainers.</li>
+                            <li>Contributed SOAP header support to BoxLang, an open-source JVM language, on a 3-person team. It was merged upstream and shipped in v1.13.0.</li>
+                            <li>Wrote the JUnit 5 test suite for the new withSoapHeaders() API (9 of 11 shipped tests) and early XML validation, revised through maintainer code review.</li>
                         </ul>
                     </div>
                 </div>
@@ -244,8 +241,7 @@
                             <span class="exp-date">Dec 2025 – Dec 2026</span>
                         </div>
                         <ul class="exp-points">
-                            <li>Helped grow membership 75% year over year, from 400 to 700+, through social events, class visits, and project promotion.</li>
-                            <li>Led campus outreach to CS students.</li>
+                            <li>Helped grow membership 75% year over year (400 to 700+) through social events, class visits, and campus outreach.</li>
                         </ul>
                     </div>
                 </div>
@@ -285,7 +281,7 @@
                             <span class="project-date">Feb–Apr 2026</span>
                         </div>
                         <p class="project-kicker">Open-source contribution · Team project</p>
-                        <p>Contributed to BoxLang, an open-source dynamic JVM language by Ortus Solutions, on a 3-person team that added SOAP header support to its SOAP client. Wrote the JUnit 5 test suite for the new withSoapHeaders() API and early XML validation and header injection, revised through review with the maintainers.</p>
+                        <p>Contributed to BoxLang, an open-source dynamic JVM language by Ortus Solutions, on a 3-person team that added SOAP header support to its SOAP client. Wrote the JUnit 5 test suite for the new withSoapHeaders() API and early XML validation, revised through review with the maintainers.</p>
                         <ul class="project-stack" aria-label="Tech stack">
                             <li class="tag">Java</li>
                             <li class="tag">JUnit 5</li>
@@ -326,17 +322,17 @@
                     <div class="card-content">
                         <div class="project-header">
                             <h3>Agent-Powered Patient Monitor</h3>
-                            <span class="project-date">Sep 2025–Present</span>
+                            <span class="project-date">Sep 2025</span>
                         </div>
                         <p class="project-kicker">ShellHacks 2025 · 3-person team</p>
                         <p>Built at ShellHacks 2025 by a 3-person team. An AI nurse agent, built with Google's Agent Development Kit (ADK) on Gemini, answers natural-language questions about patients, alerts, and floor occupancy straight from the SQLite patient database. Includes login, a patient list filterable by category, a per-patient chat view, real-time vitals, and automated alerts.</p>
                         <ul class="project-stack" aria-label="Tech stack">
-                            <li class="tag">HTML5</li>
-                            <li class="tag">CSS3</li>
-                            <li class="tag">JavaScript</li>
                             <li class="tag">Flask</li>
                             <li class="tag">SQLite</li>
-                            <li class="tag">Google ADK / Gemini</li>
+                            <li class="tag">JavaScript</li>
+                            <li class="tag">Google ADK (Gemini)</li>
+                            <li class="tag">HTML5</li>
+                            <li class="tag">CSS3</li>
                         </ul>
                         <div class="project-links">
                             <a href="https://devpost.com/software/agent-powered-patient-moniter" target="_blank" rel="noopener" class="btn-link">Devpost →</a>
@@ -352,11 +348,12 @@
                             <span class="project-date">Nov 2025</span>
                         </div>
                         <p class="project-kicker">SharkByte 2025 · 4-person team</p>
-                        <p>Team hackathon project. An interactive 3D web app where students sail a boat around a beach world to explore eight career areas. Each area opens a Google Gemini chat assistant (function calling) that generates personalized 2-year associate and 4-year bachelor's course plans for Miami Dade College, with tuition estimates, course summaries and prerequisites, instructor ratings, PDF export, and ElevenLabs text-to-speech. Helped develop and implement the Three.js front end and evaluated potential data sources for accurate data integration.</p>
+                        <p>Team hackathon project. An interactive 3D web app where students sail a boat around a beach world to explore eight career areas. Each area opens a Google Gemini chat assistant (function calling) that generates personalized 2-year associate and 4-year bachelor's course plans for Miami Dade College, with tuition estimates, course summaries and prerequisites, instructor ratings, PDF export, and ElevenLabs text-to-speech. Built the Three.js front end and evaluated data sources for its course plans.</p>
                         <ul class="project-stack" aria-label="Tech stack">
+                            <li class="tag">JavaScript</li>
                             <li class="tag">Three.js</li>
-                            <li class="tag">Cannon.js</li>
                             <li class="tag">Gemini API</li>
+                            <li class="tag">Cannon.js</li>
                             <li class="tag">ElevenLabs</li>
                             <li class="tag">Vite</li>
                             <li class="tag">Blender</li>
@@ -372,7 +369,7 @@
                     <div class="card-content">
                         <div class="project-header">
                             <h3>KoupeLiy</h3>
-                            <span class="project-date">Nov–Dec 2026</span>
+                            <span class="project-date">Nov 2026 – Present</span>
                         </div>
                         <p class="project-kicker">Barbershop walk-in queue</p>
                         <p>Local queue built with Flask and SQLite. Customers enter a name and an optional request, then keep a ticket page open to see their place in line; other names stay hidden. A password-protected barber dashboard lists who is waiting, marks a visit complete, and can clear the line. A public board shows positions without names and an estimated wait. English, Spanish, and Haitian Creole follow the browser's language.</p>
@@ -396,7 +393,7 @@
                             <span class="project-date">Jun 2026</span>
                         </div>
                         <p class="project-kicker">Team hackathon</p>
-                        <p>Contributed the FastAPI backend for a team hackathon app that turns a text prompt into layered Live2D artwork. Gemini splits the prompt into per-layer descriptions, fal.ai generates the layer images, and the backend assembles a texture atlas onto a template rig. A Next.js frontend loads that model.</p>
+                        <p>Built the FastAPI backend for a team hackathon app that turns a text prompt into layered Live2D art. Gemini plans the layers and fal.ai generates them. The backend assembles a texture atlas onto a template rig, and a Next.js frontend loads that model.</p>
                         <ul class="project-stack" aria-label="Tech stack">
                             <li class="tag">Python</li>
                             <li class="tag">FastAPI</li>
