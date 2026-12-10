@@ -127,31 +127,39 @@
                     <div class="card-content">
                         <span class="skill-icon">💻</span>
                         <h3>Languages</h3>
-                        <p>Python, JavaScript, Java</p>
+                        <p>Java, Python, JavaScript, SQL, HTML/CSS</p>
                     </div>
                 </div>
                 <div class="lego-card card-blue skill-card">
                     <div class="studs-row" aria-hidden="true"></div>
                     <div class="card-content">
                         <span class="skill-icon">🚀</span>
-                        <h3>Frameworks</h3>
-                        <p>React, React Native, Node.js, Flask</p>
+                        <h3>Frameworks &amp; Libraries</h3>
+                        <p>Flask, React, Streamlit, JUnit 5</p>
                     </div>
                 </div>
                 <div class="lego-card card-yellow skill-card">
                     <div class="studs-row studs-dark" aria-hidden="true"></div>
                     <div class="card-content text-dark">
-                        <span class="skill-icon">🛠️</span>
-                        <h3>Tools</h3>
-                        <p>Git, IntelliJ, VS Code, Xcode</p>
+                        <span class="skill-icon">🗄️</span>
+                        <h3>Databases</h3>
+                        <p>SQLite, Supabase (PostgreSQL)</p>
                     </div>
                 </div>
                 <div class="lego-card card-green skill-card">
                     <div class="studs-row" aria-hidden="true"></div>
                     <div class="card-content">
-                        <span class="skill-icon">👨🏾‍💻</span>
-                        <h3>Interests</h3>
-                        <p>UI/UX, App Dev, SWE</p>
+                        <span class="skill-icon">☁️</span>
+                        <h3>Cloud &amp; Tools</h3>
+                        <p>AWS, Google Cloud, Git/GitHub, Gradle, Postman</p>
+                    </div>
+                </div>
+                <div class="lego-card card-orange skill-card">
+                    <div class="studs-row" aria-hidden="true"></div>
+                    <div class="card-content">
+                        <span class="skill-icon">🧱</span>
+                        <h3>Concepts</h3>
+                        <p>REST APIs, OAuth 2.0, unit testing, data validation, XML/SOAP</p>
                     </div>
                 </div>
             </div>
@@ -171,15 +179,15 @@
                     <div class="card-content">
                         <div class="exp-header">
                             <div>
-                                <h3 class="exp-role">Autopilot Engineer · Tesla AI</h3>
-                                <p class="exp-company">Tesla — Miami, FL</p>
+                                <h3 class="exp-role">Super Intelligence Engineer / Tesla AI</h3>
+                                <p class="exp-company">Miami, FL</p>
                             </div>
                             <span class="exp-date">Feb 2026 – Present</span>
                         </div>
                         <ul class="exp-points">
-                            <li>Logged 1,300+ hours of structured data collection for FSD (Supervised) as a full-time operator (40 hrs/week), capturing multimodal sensor data under diverse real-world conditions.</li>
-                            <li>Performed real-time system monitoring and debugging of data acquisition hardware/software, ensuring the integrity and continuity of recorded datasets.</li>
-                            <li>Analyzed data quality and documented edge-case scenarios, generating detailed reports to support model validation and continuous improvement of autonomy systems across vehicles.</li>
+                            <li>Logged 1,300+ hours of structured data collection for FSD (Supervised) as a full-time operator (40 hrs/week), capturing multimodal sensor data across diverse real-world conditions.</li>
+                            <li>Performed real-time monitoring and basic debugging of data-acquisition hardware and software to keep recorded datasets intact and continuous.</li>
+                            <li>Analyzed data quality, documented edge-case scenarios, and wrote reports that support model validation and continuous improvement of autonomy systems.</li>
                         </ul>
                     </div>
                 </div>
@@ -196,27 +204,63 @@
                             <span class="exp-date">Jan 2026 – May 2026</span>
                         </div>
                         <ul class="exp-points">
-                            <li>Supported internal tools and cloud-backed product features using JavaScript, Python, AWS, Google Cloud, and Supabase for live users across six states.</li>
-                            <li>Researched and evaluated an AWS Optical Character Recognition (OCR) feature enabling users to scan documents and extract information for use within the platform.</li>
-                            <li>Analyzed data quality, documented edge cases, and produced validation reports that informed testing and iterative improvements to internal workflows.</li>
+                            <li>Built and deployed an AI-powered government-form finder (Python, Streamlit, Gemini API, Google Cloud) that cut lookup across 60+ federal documents from 20–30 minutes to 3–5 seconds per query for users in six states.</li>
+                            <li>Implemented hybrid authentication (service account plus OAuth 2.0 with PKCE) so each user uploads PDFs to a shared Google Drive folder under their own account, with test-user access control.</li>
+                            <li>Hardened the app for Streamlit Cloud with team-only access, caching and a 60-second refresh cooldown, and duplicate-aware Drive sync. Evaluated an AWS OCR feature and supported work on JavaScript, AWS, and Supabase.</li>
                         </ul>
                     </div>
                 </div>
 
-                <!-- INIT Leadership -->
+                <!-- BoxLang -->
                 <div class="lego-card card-green exp-card">
                     <div class="studs-row" aria-hidden="true"></div>
                     <div class="card-content">
                         <div class="exp-header">
                             <div>
+                                <h3 class="exp-role">Open-Source Contributor</h3>
+                                <p class="exp-company">BoxLang (Ortus Solutions) · Team project</p>
+                            </div>
+                            <span class="exp-date">Feb 2026 – Apr 2026</span>
+                        </div>
+                        <ul class="exp-points">
+                            <li>Contributed to BoxLang, an open-source dynamic JVM language, on a 3-person team that added SOAP header support to its SOAP client. The feature was merged upstream and shipped in BoxLang v1.13.0.</li>
+                            <li>Wrote the JUnit 5 test suite for the new withSoapHeaders() API: 9 of the 11 tests in the shipped suite, covering accepted value types and rejection of null headers, invalid XML element names, and non-scalar values.</li>
+                            <li>Implemented XML validation for header names and values and an early SOAP 1.1/1.2 header-injection approach, revised through review with the maintainers.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- INIT Leadership -->
+                <div class="lego-card card-orange exp-card">
+                    <div class="studs-row" aria-hidden="true"></div>
+                    <div class="card-content">
+                        <div class="exp-header">
+                            <div>
                                 <h3 class="exp-role">Director of Membership</h3>
-                                <p class="exp-company">INIT — Organizations &amp; Leadership</p>
+                                <p class="exp-company">INIT · Leadership</p>
                             </div>
                             <span class="exp-date">Dec 2025 – Present</span>
                         </div>
                         <ul class="exp-points">
                             <li>Grew computer science student engagement through social events, class visits, and promotion of technical projects.</li>
                             <li>Led campus outreach efforts, expanding the organization's visibility among CS students.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="lego-card card-yellow exp-card">
+                    <div class="studs-row studs-dark" aria-hidden="true"></div>
+                    <div class="card-content text-dark">
+                        <div class="exp-header">
+                            <div>
+                                <h3 class="exp-role">B.A. Computer Science</h3>
+                                <p class="exp-company">Florida International University · Miami, FL</p>
+                            </div>
+                            <span class="exp-date">Expected April 2027</span>
+                        </div>
+                        <ul class="exp-points">
+                            <li>Relevant coursework: Data Structures, Computer Architecture, Programming II, Discrete Structures, and Human-Computer Interaction.</li>
                         </ul>
                     </div>
                 </div>
@@ -235,13 +279,23 @@
                     <div class="studs-row" aria-hidden="true"></div>
                     <div class="card-content">
                         <div class="project-header">
-                            <h3>Agent Powered Patient Monitor ⚕️</h3>
-                            <span class="tag">MACHINE LEARNING</span>
+                            <h3>BoxLang SOAP Header Support</h3>
+                            <span class="project-date">Feb–Apr 2026</span>
                         </div>
-                        <p>A real-time, AI-powered patient monitoring platform that combines automated alerts, live vitals tracking, and an intelligent chat agent to help healthcare workers manage patients more efficiently.</p>
+                        <p class="project-kicker">Open-source contribution · Team project</p>
+                        <p>Contributed to BoxLang, an open-source dynamic JVM language by Ortus Solutions, on a 3-person team that added SOAP header support to its SOAP client. Wrote the JUnit 5 test suite for the new withSoapHeaders() API and early XML validation and header injection, revised through review with the maintainers.</p>
+                        <ul class="project-stack" aria-label="Tech stack">
+                            <li class="tag">Java</li>
+                            <li class="tag">JUnit 5</li>
+                            <li class="tag">Gradle</li>
+                            <li class="tag">XML/DOM</li>
+                            <li class="tag">SOAP</li>
+                        </ul>
+                        <p class="project-impact"><span class="impact-label">Impact</span>Merged upstream (PR #503) and shipped in BoxLang v1.13.0; still in the latest release, v1.20.1. Wrote 9 of the 11 tests in the shipped suite.</p>
                         <div class="project-links">
-                            <a href="https://github.com/RaphaelXVII/Agent-Powered-Patient-Moniter" target="_blank" rel="noopener" class="btn-link">View Code →</a>
-                            <a href="https://youtu.be/CyOTB0yKSfQ" target="_blank" rel="noopener" class="btn-link">Live Demo →</a>
+                            <a href="https://github.com/ortus-boxlang/BoxLang/pull/503" target="_blank" rel="noopener" class="btn-link">Merged PR →</a>
+                            <a href="https://github.com/ortus-boxlang/BoxLang/blob/v1.20.1/src/test/java/ortus/boxlang/runtime/net/soap/BoxSoapClientSoapHeadersTest.java#L1-L168" target="_blank" rel="noopener" class="btn-link">Tests →</a>
+                            <a href="https://github.com/RaphaelXVII/BoxLang-SOAP-Headers-" target="_blank" rel="noopener" class="btn-link">Fork →</a>
                         </div>
                     </div>
                 </div>
@@ -249,27 +303,60 @@
                     <div class="studs-row" aria-hidden="true"></div>
                     <div class="card-content">
                         <div class="project-header">
-                            <h3>GradTrack 🎓</h3>
-                            <span class="tag">WEB DEV</span>
+                            <h3>RitePath Document Finder</h3>
+                            <span class="project-date">Jan–May 2026</span>
                         </div>
-                        <p>Immersive AI-powered degree planning application that aligns academic decisions with career outcomes, cost efficiency, and instructor quality — instantly.</p>
-                        <div class="project-links">
-                            <a href="https://github.com/RaphaelXVII/GradTrack" target="_blank" rel="noopener" class="btn-link">View Code →</a>
-                            <a href="https://howdoigraduate.wiki" target="_blank" rel="noopener" class="btn-link">Live Demo →</a>
-                        </div>
+                        <p class="project-kicker">Software engineering internship at RitePath</p>
+                        <p>AI-powered government-form finder that lets users find the right federal document instantly instead of searching the web by hand. Uses hybrid authentication (service account plus OAuth 2.0 with PKCE) so users upload PDFs to a shared Google Drive under their own accounts, with caching, a 60-second refresh cooldown, Drive sync that catches duplicates, and team-only access.</p>
+                        <ul class="project-stack" aria-label="Tech stack">
+                            <li class="tag">Python</li>
+                            <li class="tag">Streamlit</li>
+                            <li class="tag">Google Cloud</li>
+                            <li class="tag">Gemini API</li>
+                            <li class="tag">Google OAuth 2.0</li>
+                            <li class="tag">Streamlit Cloud</li>
+                        </ul>
+                        <p class="project-impact"><span class="impact-label">Impact</span>Cut lookup across 60+ federal documents from 20–30 minutes to 3–5 seconds per query, for users in six states.</p>
                     </div>
                 </div>
                 <div class="lego-card card-red project-card">
                     <div class="studs-row" aria-hidden="true"></div>
                     <div class="card-content">
                         <div class="project-header">
-                            <h3>PokeFinder</h3>
-                            <span class="tag">APP DEV</span>
+                            <h3>Agent-Powered Patient Monitor</h3>
+                            <span class="project-date">Sep 2025–Present</span>
                         </div>
-                        <p>A simple React Native app that lets users search for any Pokémon and instantly view its basic stats, details, and information.</p>
+                        <p>Full-stack patient monitoring system with real-time vitals tracking, a Google AI agent for natural-language clinical queries, automated patient updates and alerts, and a central dashboard for managing multiple patients.</p>
+                        <ul class="project-stack" aria-label="Tech stack">
+                            <li class="tag">HTML</li>
+                            <li class="tag">CSS</li>
+                            <li class="tag">JavaScript</li>
+                            <li class="tag">Flask</li>
+                            <li class="tag">SQLite</li>
+                        </ul>
                         <div class="project-links">
-                            <a href="https://github.com/RaphaelXVII/PokemonInfo" target="_blank" rel="noopener" class="btn-link">View Code →</a>
-                            <a href="#" class="btn-link">Demo coming soon →</a>
+                            <a href="https://github.com/RaphaelXVII/Agent-Powered-Patient-Moniter" target="_blank" rel="noopener" class="btn-link">View Code →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="lego-card card-orange project-card">
+                    <div class="studs-row" aria-hidden="true"></div>
+                    <div class="card-content">
+                        <div class="project-header">
+                            <h3>KoupeLiy</h3>
+                            <span class="project-date">Nov–Dec 2026</span>
+                        </div>
+                        <p class="project-kicker">Barbershop walk-in queue</p>
+                        <p>Local queue built with Flask and SQLite. Customers enter a name and an optional request, then keep a ticket page open to see their place in line; other names stay hidden. A password-protected barber dashboard lists who is waiting, marks a visit complete, and can clear the line. A public board shows positions without names and an estimated wait. English, Spanish, and Haitian Creole follow the browser's language.</p>
+                        <ul class="project-stack" aria-label="Tech stack">
+                            <li class="tag">Python</li>
+                            <li class="tag">Flask</li>
+                            <li class="tag">SQLite</li>
+                            <li class="tag">HTML</li>
+                            <li class="tag">CSS</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/RaphaelXVII/KoupeLiy" target="_blank" rel="noopener" class="btn-link">View Code →</a>
                         </div>
                     </div>
                 </div>
@@ -277,13 +364,20 @@
                     <div class="studs-row studs-dark" aria-hidden="true"></div>
                     <div class="card-content text-dark">
                         <div class="project-header">
-                            <h3>RitePath Document Finder</h3>
-                            <span class="tag">AI / CLOUD</span>
+                            <h3>PromptTuber</h3>
+                            <span class="project-date">Jun 2026</span>
                         </div>
-                        <p>An AI-powered government-form retrieval app (Python, Streamlit, Google Cloud, Gemini API) that cut lookup across 60+ federal documents from 20–30 minutes of manual searching to 3–5 seconds per query for users in six states, with hybrid OAuth 2.0 + service-account authentication.</p>
+                        <p class="project-kicker">Team hackathon</p>
+                        <p>Contributed the FastAPI backend for a team hackathon app that turns a text prompt into layered Live2D artwork. Gemini splits the prompt into per-layer descriptions, fal.ai generates the layer images, and the backend assembles a texture atlas onto a template rig. A Next.js frontend loads that model.</p>
+                        <ul class="project-stack" aria-label="Tech stack">
+                            <li class="tag">Python</li>
+                            <li class="tag">FastAPI</li>
+                            <li class="tag">Gemini API</li>
+                            <li class="tag">fal.ai</li>
+                            <li class="tag">Next.js</li>
+                        </ul>
                         <div class="project-links">
-                            <a href="#" class="btn-link">Repo coming soon →</a>
-                            <a href="#" class="btn-link">Demo coming soon →</a>
+                            <a href="https://github.com/RaphaelXVII/CursorHackathon" target="_blank" rel="noopener" class="btn-link">View Code →</a>
                         </div>
                     </div>
                 </div>
@@ -303,7 +397,7 @@
                     <div class="social-links">
                         <a href="https://github.com/RaphaelXVII" target="_blank" rel="noopener" class="social-btn s-blue">GitHub</a>
                         <a href="https://www.linkedin.com/in/raphaeltalonfiu" target="_blank" rel="noopener" class="social-btn s-blue">LinkedIn</a>
-                        <a href="Raphael_Talons_Resume (5).pdf" target="_blank" rel="noopener" class="social-btn s-green">Resume</a>
+                        <a href="Raphael_Talon_Resume.pdf" target="_blank" rel="noopener" class="social-btn s-green">Resume</a>
                         <a href="https://www.instagram.com/raphael.xvii/" target="_blank" rel="noopener" class="social-btn s-red">Instagram</a>
                     </div>
                 </div>

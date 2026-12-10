@@ -449,6 +449,7 @@ body {
 /* ---- SECTIONS ---- */
 .section {
     margin-bottom: 100px;
+    scroll-margin-top: 120px;
 }
 
 /* Section title plate */
@@ -481,7 +482,7 @@ body {
 /* ---- SKILLS GRID ---- */
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 24px;
 }
 
@@ -533,6 +534,29 @@ body {
     font-size: 1.4rem;
     color: rgba(255, 255, 255, 0.95);
     line-height: 1.2;
+    flex: 1;
+    min-width: 12rem;
+}
+
+.project-date {
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.92);
+    background: rgba(0, 0, 0, 0.22);
+    padding: 5px 12px;
+    border-radius: 4px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.project-kicker {
+    font-weight: 800;
+    font-size: 0.82rem;
+    letter-spacing: 0.2px;
+    margin: -4px 0 8px;
+    color: rgba(255, 255, 255, 0.78);
 }
 
 .tag {
@@ -555,11 +579,72 @@ body {
     font-size: 0.93rem;
 }
 
+.project-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 14px;
+    list-style: none;
+}
+
+.project-stack .tag {
+    font-size: 0.68rem;
+    letter-spacing: 0.6px;
+}
+
+.project-impact {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 2px solid rgba(0, 0, 0, 0.16);
+}
+
+.impact-label {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 0.72rem;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
 .project-links {
     display: flex;
     gap: 10px;
     margin-top: 18px;
     flex-wrap: wrap;
+}
+
+/* Light bricks need dark type; the default project text is written for dark bricks. */
+.project-card.card-yellow .card-content h3,
+.project-card.card-white .card-content h3 {
+    color: rgba(0, 0, 0, 0.88);
+}
+
+.project-card.card-yellow .card-content p,
+.project-card.card-white .card-content p,
+.project-card.card-yellow .project-kicker,
+.project-card.card-white .project-kicker {
+    color: rgba(0, 0, 0, 0.75);
+}
+
+.project-card.card-yellow .project-date,
+.project-card.card-yellow .tag,
+.project-card.card-white .project-date,
+.project-card.card-white .tag {
+    color: rgba(0, 0, 0, 0.75);
+    background: rgba(0, 0, 0, 0.12);
+}
+
+.project-card.card-yellow .btn-link,
+.project-card.card-white .btn-link {
+    color: rgba(0, 0, 0, 0.82);
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.project-card.card-yellow .btn-link:hover,
+.project-card.card-white .btn-link:hover {
+    color: var(--text-dark);
+    background: rgba(0, 0, 0, 0.18);
 }
 
 .btn-link {
