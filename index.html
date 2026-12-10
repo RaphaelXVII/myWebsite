@@ -78,7 +78,7 @@
                 <div class="header-text">
                     <h1 class="main-title">RAPHAEL TALON</h1>
                     <p class="subtitle">Computer Science Major · Developer · Builder</p>
-                    <p class="tagline">Open to SWE internships — let's build something 🧱</p>
+                    <p class="tagline">Open to software engineering and data engineering/analyst roles — let's build something 🧱</p>
                 </div>
                 <div class="header-photo-wrap">
                     <img src="IMG_1364.PNG" alt="Raphael Talon" class="header-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
@@ -109,7 +109,7 @@
             <div class="lego-card card-white">
                 <div class="studs-row studs-dark" aria-hidden="true"></div>
                 <div class="card-content text-dark">
-                    <p>Hii! My name is Raphael Talon, a Computer Science major (B.A) passionate about building innovative tech apps and changing lives with new ideas. I love analyzing problems and turning them into code, exploring new technologies, and creating projects that help me learn new coding skills. I am also intrested in Data Engineering and being able build data that has a major impact on the futue on tech. </p>
+                    <p>Hii! My name is Raphael Talon, a Computer Science major (B.A) passionate about building innovative tech apps and changing lives with new ideas. I love analyzing problems and turning them into code, exploring new technologies, and creating projects that help me learn new coding skills. I am also interested in Data Engineering and being able to build data that has a major impact on the future of tech.</p>
                     <p>When I'm not coding, you can catch me playing soccer ⚽️, in the gym 🏋🏾, exploring the city 🌇, or listening to frank ocean pushing code.</p>
                 </div>
             </div>
@@ -207,7 +207,7 @@
                         <ul class="exp-points">
                             <li>Built and deployed an AI-powered government-form finder (Python, Streamlit, Gemini API, Google Cloud) that cut lookup across 60+ federal documents from 20–30 minutes to 3–5 seconds per query for users in six states.</li>
                             <li>Implemented hybrid authentication (service account plus OAuth 2.0 with PKCE) so each user uploads PDFs to a shared Google Drive folder under their own account, with test-user access control.</li>
-                            <li>Hardened the app for Streamlit Cloud with team-only access, caching and a 60-second refresh cooldown, and duplicate-aware Drive sync.</li>
+                            <li>Hardened the app with Streamlit Secrets, team-only access, caching and a 60-second refresh cooldown, and duplicate-aware Drive sync, and deployed it on Streamlit Cloud for zero-install team access.</li>
                             <li>Evaluated AWS Optical Character Recognition (OCR) so users could scan documents and extract data into the platform.</li>
                         </ul>
                     </div>
@@ -309,7 +309,7 @@
                             <span class="project-date">Jan–May 2026</span>
                         </div>
                         <p class="project-kicker">Software engineering internship at RitePath</p>
-                        <p>AI-powered government-form finder that lets users find the right federal document instantly instead of searching the web by hand. Uses hybrid authentication (service account plus OAuth 2.0 with PKCE) so users upload PDFs to a shared Google Drive under their own accounts, with caching, a 60-second refresh cooldown, Drive sync that catches duplicates, and team-only access.</p>
+                        <p>AI-powered government-form finder that lets users find the right federal document instantly instead of searching the web by hand. Uses hybrid authentication (service account plus OAuth 2.0 with PKCE) so users upload PDFs to a shared Google Drive under their own accounts, with caching, a 60-second refresh cooldown, Drive sync that catches duplicates, team-only access, and Streamlit Secrets. Deployed on Streamlit Cloud for zero-install team access.</p>
                         <ul class="project-stack" aria-label="Tech stack">
                             <li class="tag">Python</li>
                             <li class="tag">Streamlit</li>
@@ -328,17 +328,42 @@
                             <h3>Agent-Powered Patient Monitor</h3>
                             <span class="project-date">Sep 2025–Present</span>
                         </div>
-                        <p>Full-stack patient monitoring system with real-time vitals tracking, a Google Gemini AI agent for natural-language clinical queries, automated patient updates and alerts, and a central dashboard for managing multiple patients.</p>
+                        <p class="project-kicker">ShellHacks 2025 · 3-person team</p>
+                        <p>Built at ShellHacks 2025 by a 3-person team. An AI nurse agent, built with Google's Agent Development Kit (ADK) on Gemini, answers natural-language questions about patients, alerts, and floor occupancy straight from the SQLite patient database. Includes login, a patient list filterable by category, a per-patient chat view, real-time vitals, and automated alerts.</p>
                         <ul class="project-stack" aria-label="Tech stack">
-                            <li class="tag">HTML</li>
-                            <li class="tag">CSS</li>
+                            <li class="tag">HTML5</li>
+                            <li class="tag">CSS3</li>
                             <li class="tag">JavaScript</li>
                             <li class="tag">Flask</li>
                             <li class="tag">SQLite</li>
-                            <li class="tag">Gemini API</li>
+                            <li class="tag">Google ADK / Gemini</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://github.com/RaphaelXVII/Agent-Powered-Patient-Moniter" target="_blank" rel="noopener" class="btn-link">View Code →</a>
+                            <a href="https://devpost.com/software/agent-powered-patient-moniter" target="_blank" rel="noopener" class="btn-link">Devpost →</a>
+                            <a href="https://github.com/RaphaelXVII/Agent-Powered-Patient-Moniter" target="_blank" rel="noopener" class="btn-link">GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="lego-card card-blue project-card">
+                    <div class="studs-row" aria-hidden="true"></div>
+                    <div class="card-content">
+                        <div class="project-header">
+                            <h3>GradTrack</h3>
+                            <span class="project-date">Nov 2025</span>
+                        </div>
+                        <p class="project-kicker">SharkByte 2025 · 4-person team</p>
+                        <p>Team hackathon project. An interactive 3D web app where students sail a boat around a beach world to explore eight career areas. Each area opens a Google Gemini chat assistant (function calling) that generates personalized 2-year associate and 4-year bachelor's course plans for Miami Dade College, with tuition estimates, course summaries and prerequisites, instructor ratings, PDF export, and ElevenLabs text-to-speech. Helped develop and implement the Three.js front end and evaluated potential data sources for accurate data integration.</p>
+                        <ul class="project-stack" aria-label="Tech stack">
+                            <li class="tag">Three.js</li>
+                            <li class="tag">Cannon.js</li>
+                            <li class="tag">Gemini API</li>
+                            <li class="tag">ElevenLabs</li>
+                            <li class="tag">Vite</li>
+                            <li class="tag">Blender</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://devpost.com/software/gradtrack" target="_blank" rel="noopener" class="btn-link">Devpost →</a>
+                            <a href="https://howdoigraduate.wiki" target="_blank" rel="noopener" class="btn-link">Live Demo →</a>
                         </div>
                     </div>
                 </div>
